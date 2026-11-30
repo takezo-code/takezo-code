@@ -8,7 +8,6 @@ Hoje, com mais de dois anos na área, descobri que o que mais me prende é o bac
 
 Estou sempre à procura de conhecimento, estudando um pouco mais a cada dia. Quero evoluir não só na minha carreira profissional, mas também como pessoa.
 
----
 
 ## Stack
 
