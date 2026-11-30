@@ -24,18 +24,6 @@ Estou sempre à procura de conhecimento, estudando um pouco mais a cada dia. Que
 
 ---
 
-### Projetos
-
-- [Painel da Bola](https://github.com/takezo-code/painel-da-bola) — **Next.js · TypeScript · Tailwind CSS · Zod**\
-  Painel de futebol com 11 competições de clubes: classificação, jogos, artilharia, comparador de times e times favoritos.
-
-- [Sistema ECOS](https://github.com/takezo-code/Sistema-Ecos) — **React · Vite · Tailwind CSS · Zustand**\
-  Plataforma de RPG de mesa para gerenciar campanhas, personagens, narrativa e combate direto no navegador.
-
-**Em andamento:** API de chamados (**Java · Spring Boot · PostgreSQL · Docker**) e API de carteira digital.
-
----
-
 ### Contato
 
 [LinkedIn](https://www.linkedin.com/in/thales-ribeiro-27149a34b/) · [E-mail](mailto:thales.gcr05@gmail.com)
