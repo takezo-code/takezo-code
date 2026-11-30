@@ -1,4 +1,4 @@
-# Thales Ribeiro • Engenheiro de Software Back-end (Java · Spring Boot · Python)
+# Thales Ribeiro • Engenheiro de Software Back-end
 
 ## Sobre mim
 
