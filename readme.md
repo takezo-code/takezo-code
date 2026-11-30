@@ -1,6 +1,6 @@
 # Thales Ribeiro • Engenheiro de Software Back-end
 
-## Sobre mim
+Sobre mim
 
 Sou apaixonado por tecnologia desde cedo. Tudo começou com os videogames e a internet, e aquela curiosidade de querer entender como as coisas funcionam por trás da tela nunca passou.
 
