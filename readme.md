@@ -1,4 +1,4 @@
-# Thales Ribeiro • Engenheiro de Software Back-end.
+# Thales Ribeiro • Engenheiro de Software.
 
 ### Sobre mim
 
