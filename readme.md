@@ -1,4 +1,4 @@
-# Thales Ribeiro • Engenheiro de Software.
+# Thales Ribeiro • Desenvolvedor Full Stack
 
 ### Sobre mim
 
