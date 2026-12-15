@@ -16,7 +16,7 @@ Estou sempre à procura de conhecimento, estudando um pouco mais a cada dia. Que
 
 **Back-end:** Spring Boot (Spring Data JPA, Spring Security) • FastAPI
 
-**Front-end:** React • Next.js • Tailwind CSS
+**Front-end:** React • Next.js
 
 **Bancos de dados:** PostgreSQL • SQLite
 
