@@ -4,7 +4,7 @@
 
 Sou apaixonado por tecnologia desde cedo. Tudo começou com os videogames e a internet, e aquela curiosidade de querer entender como as coisas funcionam por trás da tela nunca passou.
 
-Hoje, com mais de dois anos na área, descobri que o que mais me prende é o **back-end**: criar APIs, organizar a lógica de um sistema e ver tudo se encaixando. Trabalho com **Java** e **Spring Boot** e gosto de resolver problemas de verdade, aqueles que o usuário sente no dia a dia.
+Hoje, com mais de dois anos na área, descobri que o que mais me prende é o **back-end**: criar APIs, organizar a lógica de um sistema e ver tudo se encaixando. Trabalho com **Java** e **Spring Boot** e gosto de resolver problemas de verdade, aqueles que o usuário sente no dia a dia. No front, uso **React** e **TypeScript** para dar cara a esses sistemas.
 
 Estou sempre à procura de conhecimento, estudando um pouco mais a cada dia. Quero evoluir não só na minha carreira profissional, mas também como pessoa.
 
@@ -12,11 +12,13 @@ Estou sempre à procura de conhecimento, estudando um pouco mais a cada dia. Que
 
 ### Stack
 
-**Linguagens:** Java • Python
+**Linguagens:** Java • Python • JavaScript • TypeScript • SQL
 
 **Back-end:** Spring Boot (Spring Data JPA, Spring Security) • FastAPI
 
-**Bancos de dados:** PostgreSQL • SQL
+**Front-end:** React • Next.js • Tailwind CSS
+
+**Bancos de dados:** PostgreSQL • SQLite
 
 **Testes e CI:** JUnit • Mockito • GitHub Actions
 
