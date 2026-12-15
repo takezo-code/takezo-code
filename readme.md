@@ -12,7 +12,7 @@ Estou sempre à procura de conhecimento, estudando um pouco mais a cada dia. Que
 
 ### Stack
 
-**Linguagens:** Java • Python • JavaScript • TypeScript • SQL
+**Linguagens:** Java • Python • JavaScript • TypeScript
 
 **Back-end:** Spring Boot (Spring Data JPA, Spring Security) • FastAPI
 
